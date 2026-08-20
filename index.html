@@ -3,8 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <title>my clock</title>
+
+  <p id="myP"></p>
 </head>
 <body>
 
+
+<script>
+  function myClock(){
+    let myHour= new Date().getHours();
+    let myMinutes= new Date().getMinutes();
+    let mySeconds= new Date().getSeconds();
+    let myP= document.getElementById("myP")
+    let myText = myHour +":"+ myMinutes + ":"+mySeconds  ;
+    myP.innerText= myText;
+  }
+  setInterval(myClock,1000)
+
+
+
+
+
+
+
+</script>
 </body>
 </html>
